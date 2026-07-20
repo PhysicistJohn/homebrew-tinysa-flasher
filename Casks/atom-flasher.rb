@@ -1,11 +1,11 @@
-cask "tinysa-flasher" do
+cask "atom-flasher" do
   version "1.0.0"
   sha256 "PLACEHOLDER_ARM64_SHA256"
 
-  url "https://github.com/PhysicistJohn/TinySA_Flasher-releases/releases/download/v#{version}/TinySA%20Flasher-#{version}-arm64.dmg"
+  url "https://github.com/PhysicistJohn/Atom-Flasher-releases/releases/download/v#{version}/TinySA%20Flasher-#{version}-arm64.dmg"
   name "TinySA Flasher"
   desc "Fail-closed standalone firmware updater for tinySA Ultra / Ultra+ ZS407"
-  homepage "https://github.com/PhysicistJohn/TinySA_Flasher-releases"
+  homepage "https://github.com/PhysicistJohn/Atom-Flasher-releases"
 
   depends_on arch: :arm64
   depends_on macos: ">= :monterey"
@@ -17,7 +17,7 @@ cask "tinysa-flasher" do
     Homebrew avoids the Gatekeeper quarantine prompt that a direct browser
     download would trigger, but this does not establish Apple's publisher
     trust. Verify the release checksum against the published SHA256SUMS at
-    https://github.com/PhysicistJohn/TinySA_Flasher-releases/releases before
+    https://github.com/PhysicistJohn/Atom-Flasher-releases/releases before
     flashing real hardware.
 
     A physical dfu-util 0.11 install is required for firmware updates:
